@@ -10,6 +10,7 @@
 * [Algorithms](algorithms-for-point-set/algorithms/README.md)
   * [k-Median Clustering](algorithms-for-point-set/algorithms/k-median-clustering.md)
   * [k-median++](algorithms-for-point-set/algorithms/k-median++.md)
+  * [Maximum Numerical Discrepancy](algorithms-for-point-set/algorithms/MND.md)
 * [API](algorithms-for-point-set/api.md)
 
 ## Algorithms for Time series
